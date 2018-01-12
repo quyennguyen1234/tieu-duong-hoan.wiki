@@ -8,7 +8,7 @@ Phương pháp điều trị bằng thuốc đông y không những giúp ngư�
 
 Nếu không biết Tiểu đường hoàn mua ở đâu bạn có thể đến trực tiếp công ty để mua hàng hoặc gọi điện để các chuyên viên tư vấn của chúng tôi có thể giải đáp cho bạn hoặc hỗ trợ bạn trong quá trình đặt hàng. 
 
-![Tiểu đường hoàn](http://difocoshop.com/wp-content/uploads/2018/01/TIEU-DUONG-ON-DINH-e1515074296934.gif)
+![Tiểu đường hoàn](http://difocoshop.com/wp-content/uploads/2017/10/batch_24740256_791026957743472_909949949_o-e1515080200310.png)
 
 Tìm hiểu Tiểu đường hoàn [TẠI ĐÂY](http://difocoshop.com/san-pham/tieu-duong-hoan/)
 
