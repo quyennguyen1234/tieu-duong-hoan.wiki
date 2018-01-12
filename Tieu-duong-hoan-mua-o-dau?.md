@@ -1,4 +1,4 @@
-Tiểu đường hoàn mua ở đâu?
+**Tiểu đường hoàn mua ở đâu?**
 Để giúp bệnh nhân giải đáp thắc mắc [tiểu đường hoàn mua ở đâu](http://difocoshop.com/tim-hieu-ngay-san-pham-tieu-duong-hoan-mua-o-dau/) cũng như nắm rõ hơn một số thông tin về Tiểu đường hoàn và cơ chế trong  việc điều trị tiểu đường của các loại thuốc đông y chúng tôi mời bạn đọc cùng tham khảo trong bài viết này. 
 Ưu điểm của phương pháp trị tiểu đường bằng thuốc đông y.
 
@@ -22,11 +22,11 @@ Thành phần trong Tiểu đường hoàn bao gồm các loại thảo dược 
 
 Bên cạnh đó, nó còn có tác dụng giúp người bệnh bồi bổ cơ thể và sức khỏe; ngăn ngừa hiệu quả sự xuất hiện của các biến chứng do tiểu đường gây ra và phục hồi chức năng cho các cơ quan như gan, thận giúp quá trình điều trị diễn ra thuận lợi hơn. 
 
-Tiểu đường hoàn mua ở đâu cũng như những thông tin về Tiểu đường hoàn có thể bạn đã hiểu rõ hơn và yên tâm hơn. Mặc dù vậy, nhưng trong việc điều trị bạn không chỉ sử dụng sản phẩm điều trị mà còn phải tuân thủ nghiêm ngặt các nguyên tắc về chế độ ăn uống và sinh hoạt để đảm bảo quá trình điều trị diễn ra tốt nhất. 
+**Tiểu đường hoàn mua ở đâu** cũng như những thông tin về Tiểu đường hoàn có thể bạn đã hiểu rõ hơn và yên tâm hơn. Mặc dù vậy, nhưng trong việc điều trị bạn không chỉ sử dụng sản phẩm điều trị mà còn phải tuân thủ nghiêm ngặt các nguyên tắc về chế độ ăn uống và sinh hoạt để đảm bảo quá trình điều trị diễn ra tốt nhất. 
 
 ![Cảm nhận khách hàng](http://difocoshop.com/wp-content/uploads/2017/10/23960922_785584234954411_1071268730_o-e1515080355105.png)
 
-Chế độ ăn uống cho bệnh nhân tiểu đường
+**Chế độ ăn uống cho bệnh nhân tiểu đường**
 
 Cung cấp đủ nước 40ml/cân nặng/ngày.
 
