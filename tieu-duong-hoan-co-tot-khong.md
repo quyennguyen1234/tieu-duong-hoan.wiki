@@ -1,1 +1,1 @@
-![khach hang](http://difocoshop.com/wp-content/uploads/2017/10/23960922_785584234954411_1071268730_o-e1515080355105.png)
+![khach hang](http://difocoshop.com/wp-content/uploads/2017/10/batch_24740256_791026957743472_909949949_o-e1515080200310.png)
