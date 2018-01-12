@@ -8,7 +8,7 @@ Phương pháp điều trị bằng thuốc đông y không những giúp ngư�
 
 Nếu không biết Tiểu đường hoàn mua ở đâu bạn có thể đến trực tiếp công ty để mua hàng hoặc gọi điện để các chuyên viên tư vấn của chúng tôi có thể giải đáp cho bạn hoặc hỗ trợ bạn trong quá trình đặt hàng. 
 
-![Tiểu đường hoàn giải pháp trị bệnh tiểu đường](http://difocoshop.com/wp-content/uploads/2018/01/TIEU-DUONG-ON-DINH-e1515074296934.gif)
+![Tiểu đường hoàn](http://difocoshop.com/wp-content/uploads/2018/01/TIEU-DUONG-ON-DINH-e1515074296934.gif)
 
 Tìm hiểu Tiểu đường hoàn [TẠI ĐÂY](http://difocoshop.com/san-pham/tieu-duong-hoan/)
 
@@ -24,7 +24,7 @@ Bên cạnh đó, nó còn có tác dụng giúp người bệnh bồi bổ cơ 
 
 Tiểu đường hoàn mua ở đâu cũng như những thông tin về Tiểu đường hoàn có thể bạn đã hiểu rõ hơn và yên tâm hơn. Mặc dù vậy, nhưng trong việc điều trị bạn không chỉ sử dụng sản phẩm điều trị mà còn phải tuân thủ nghiêm ngặt các nguyên tắc về chế độ ăn uống và sinh hoạt để đảm bảo quá trình điều trị diễn ra tốt nhất. 
 
-![Cảm nhận khách hàng về sản phẩm Tiểu đường hoàn](http://difocoshop.com/wp-content/uploads/2018/01/54-e1515074370480.jpg)
+![Cảm nhận khách hàng](http://difocoshop.com/wp-content/uploads/2018/01/54-e1515074370480.jpg)
 
 Chế độ ăn uống cho bệnh nhân tiểu đường
 
@@ -39,7 +39,7 @@ Không nên thay đổi quá nhanh và nhiều cơ cấu cũng như khối lư�
 
 Không nên quá kiêng khem mà cần bổ sung đầy đủ các chất dinh dưỡng: chất đạm, béo, bột đường, vitamin, muối khoáng, chất xơ…
 
-![Thảo dược Tiểu đường hoàn 100% từ thiên nhiên](http://difocoshop.com/wp-content/uploads/2017/10/batch_24740256_791026957743472_909949949_o-2-e1515079419454.png)
+![Thảo dược Tiểu đường hoàn](http://difocoshop.com/wp-content/uploads/2017/10/batch_24740256_791026957743472_909949949_o-2-e1515079419454.png)
 
 Bên cạnh chế độ dinh dưỡng hàng ngày hợp lý, người bệnh cần chú ý chế độ luyện tập, dùng thuốc theo đúng chỉ định của bác sĩ hoặc cần bổ sung thêm các sản phẩm từ thảo dược giúp ổn định và kiểm soát đường huyết, giảm các biến chứng nguy hiểm của bệnh tiểu đường cũng là điều rất quan trọng.
 
